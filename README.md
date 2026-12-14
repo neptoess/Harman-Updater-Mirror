@@ -25,7 +25,7 @@ After Harman sold DigiTech to Cor-Tek in 2022 and `digitech.com` was rebuilt, th
 
 ### Step 1: Download the Full Payload Archive
 
-Because Git repositories restrict large binary files, download the complete `firmware.zip` release archive from the **Releases** page (or Internet Archive mirror) and extract it.
+Because Git repositories restrict large binary files, download the complete `firmware.zip` release archive from the **Releases** page (or Internet Archive [mirror](https://archive.org/details/harman-updater-mirror) ) and extract it.
 
 ### Step 2: Point `digitech.com` and `lexiconpro.com` to Localhost
 
